@@ -1,206 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-07-20",
-      "repos": {
-        "openai/GABRIEL": {
-          "forks": 64,
-          "pushed_at": "2026-07-15T19:04:05Z",
-          "stars": 408
-        },
-        "openai/apps-sdk-ui": {
-          "forks": 120,
-          "pushed_at": "2026-05-20T00:30:48Z",
-          "stars": 915
-        },
-        "openai/build-hours": {
-          "forks": 173,
-          "pushed_at": "2026-06-03T17:53:19Z",
-          "stars": 815
-        },
-        "openai/chatkit-js": {
-          "forks": 184,
-          "pushed_at": "2026-06-15T20:38:29Z",
-          "stars": 1936
-        },
-        "openai/chatkit-python": {
-          "forks": 126,
-          "pushed_at": "2026-05-19T05:03:23Z",
-          "stars": 387
-        },
-        "openai/codex": {
-          "forks": 14938,
-          "pushed_at": "2026-07-20T06:15:47Z",
-          "stars": 99813
-        },
-        "openai/codex-action": {
-          "forks": 148,
-          "pushed_at": "2026-07-17T06:33:17Z",
-          "stars": 1130
-        },
-        "openai/codex-plugin-cc": {
-          "forks": 1864,
-          "pushed_at": "2026-07-08T00:17:31Z",
-          "stars": 29369
-        },
-        "openai/codex-universal": {
-          "forks": 265,
-          "pushed_at": "2026-05-02T20:28:32Z",
-          "stars": 982
-        },
-        "openai/euphony": {
-          "forks": 41,
-          "pushed_at": "2026-04-22T05:28:59Z",
-          "stars": 412
-        },
-        "openai/frontier-evals": {
-          "forks": 172,
-          "pushed_at": "2026-04-21T20:53:31Z",
-          "stars": 1254
-        },
-        "openai/gpt-oss": {
-          "forks": 2120,
-          "pushed_at": "2026-06-09T22:51:22Z",
-          "stars": 20237
-        },
-        "openai/imagegencam": {
-          "forks": 48,
-          "pushed_at": "2026-06-08T02:25:50Z",
-          "stars": 420
-        },
-        "openai/mle-bench": {
-          "forks": 256,
-          "pushed_at": "2026-04-24T17:33:44Z",
-          "stars": 1641
-        },
-        "openai/openai-agents-js": {
-          "forks": 866,
-          "pushed_at": "2026-07-19T04:08:43Z",
-          "stars": 3430
-        },
-        "openai/openai-agents-python": {
-          "forks": 4354,
-          "pushed_at": "2026-07-20T06:47:51Z",
-          "stars": 28028
-        },
-        "openai/openai-cli": {
-          "forks": 39,
-          "pushed_at": "2026-07-17T17:18:23Z",
-          "stars": 640
-        },
-        "openai/openai-cookbook": {
-          "forks": 12655,
-          "pushed_at": "2026-07-17T19:36:04Z",
-          "stars": 74763
-        },
-        "openai/openai-dotnet": {
-          "forks": 408,
-          "pushed_at": "2026-07-18T04:37:46Z",
-          "stars": 2653
-        },
-        "openai/openai-go": {
-          "forks": 335,
-          "pushed_at": "2026-07-18T13:03:24Z",
-          "stars": 3347
-        },
-        "openai/openai-guardrails-python": {
-          "forks": 39,
-          "pushed_at": "2026-07-20T01:39:54Z",
-          "stars": 218
-        },
-        "openai/openai-java": {
-          "forks": 239,
-          "pushed_at": "2026-07-17T22:02:49Z",
-          "stars": 1492
-        },
-        "openai/openai-node": {
-          "forks": 1546,
-          "pushed_at": "2026-07-17T19:55:43Z",
-          "stars": 11049
-        },
-        "openai/openai-openapi": {
-          "forks": 516,
-          "pushed_at": "2026-07-16T16:39:21Z",
-          "stars": 2449
-        },
-        "openai/openai-python": {
-          "forks": 4962,
-          "pushed_at": "2026-07-17T20:29:07Z",
-          "stars": 31179
-        },
-        "openai/openai-realtime-meeting-assistant": {
-          "forks": 41,
-          "pushed_at": "2026-05-11T18:27:50Z",
-          "stars": 263
-        },
-        "openai/openai-ruby": {
-          "forks": 53,
-          "pushed_at": "2026-07-17T17:17:42Z",
-          "stars": 442
-        },
-        "openai/orchard": {
-          "forks": 43,
-          "pushed_at": "2026-07-16T21:59:22Z",
-          "stars": 466
-        },
-        "openai/parameter-golf": {
-          "forks": 3315,
-          "pushed_at": "2026-05-04T20:07:19Z",
-          "stars": 5163
-        },
-        "openai/planttalk": {
-          "forks": 33,
-          "pushed_at": "2026-06-30T02:26:08Z",
-          "stars": 284
-        },
-        "openai/plugins": {
-          "forks": 584,
-          "pushed_at": "2026-07-14T17:41:06Z",
-          "stars": 4623
-        },
-        "openai/privacy-filter": {
-          "forks": 229,
-          "pushed_at": "2026-04-22T19:55:02Z",
-          "stars": 2572
-        },
-        "openai/role-specific-plugins": {
-          "forks": 66,
-          "pushed_at": "2026-07-13T23:17:20Z",
-          "stars": 448
-        },
-        "openai/simple-evals": {
-          "forks": 497,
-          "pushed_at": "2026-04-22T22:16:18Z",
-          "stars": 4574
-        },
-        "openai/skills": {
-          "forks": 1627,
-          "pushed_at": "2026-07-14T16:47:46Z",
-          "stars": 23968
-        },
-        "openai/symphony": {
-          "forks": 2638,
-          "pushed_at": "2026-07-18T15:47:10Z",
-          "stars": 26053
-        },
-        "openai/tart": {
-          "forks": 330,
-          "pushed_at": "2026-07-17T18:47:58Z",
-          "stars": 6293
-        },
-        "openai/tiktoken": {
-          "forks": 1553,
-          "pushed_at": "2026-05-24T08:43:54Z",
-          "stars": 18783
-        },
-        "openai/vetu": {
-          "forks": 12,
-          "pushed_at": "2026-07-07T03:13:32Z",
-          "stars": 275
-        }
-      }
-    },
-    {
       "date": "2026-07-21",
       "repos": {
         "openai/GABRIEL": {
@@ -24537,6 +24337,186 @@
           "forks": 150,
           "pushed_at": "2026-12-03T00:18:04Z",
           "stars": 677
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "repos": {
+        "openai/NavierStokesAndEuler": {
+          "forks": 236,
+          "pushed_at": "2026-09-10T15:14:13Z",
+          "stars": 2158
+        },
+        "openai/build-hours": {
+          "forks": 185,
+          "pushed_at": "2026-11-13T17:09:04Z",
+          "stars": 863
+        },
+        "openai/chatkit-python": {
+          "forks": 136,
+          "pushed_at": "2026-12-02T00:02:46Z",
+          "stars": 397
+        },
+        "openai/codex": {
+          "forks": 21776,
+          "pushed_at": "2026-12-08T04:43:02Z",
+          "stars": 137576
+        },
+        "openai/codex-action": {
+          "forks": 192,
+          "pushed_at": "2026-12-07T22:32:35Z",
+          "stars": 1319
+        },
+        "openai/codex-security": {
+          "forks": 1171,
+          "pushed_at": "2026-12-08T04:32:18Z",
+          "stars": 14615
+        },
+        "openai/frontier-evals": {
+          "forks": 186,
+          "pushed_at": "2026-10-12T17:47:27Z",
+          "stars": 1354
+        },
+        "openai/gpt-oss": {
+          "forks": 2207,
+          "pushed_at": "2026-10-29T16:42:13Z",
+          "stars": 20595
+        },
+        "openai/human-eval": {
+          "forks": 482,
+          "pushed_at": "2026-10-16T19:05:13Z",
+          "stars": 3438
+        },
+        "openai/math": {
+          "forks": 2104,
+          "pushed_at": "2026-12-05T01:03:57Z",
+          "stars": 19072
+        },
+        "openai/mcp-extensions": {
+          "forks": 58,
+          "pushed_at": "2026-11-10T22:55:15Z",
+          "stars": 1216
+        },
+        "openai/mcpfs": {
+          "forks": 166,
+          "pushed_at": "2026-12-01T22:52:24Z",
+          "stars": 3051
+        },
+        "openai/model_spec": {
+          "forks": 107,
+          "pushed_at": "2026-11-12T06:16:56Z",
+          "stars": 847
+        },
+        "openai/openai-agents-js": {
+          "forks": 1039,
+          "pushed_at": "2026-12-08T00:27:11Z",
+          "stars": 4072
+        },
+        "openai/openai-agents-python": {
+          "forks": 5191,
+          "pushed_at": "2026-12-08T05:56:02Z",
+          "stars": 31089
+        },
+        "openai/openai-cli": {
+          "forks": 97,
+          "pushed_at": "2026-12-08T03:05:26Z",
+          "stars": 1198
+        },
+        "openai/openai-cookbook": {
+          "forks": 13118,
+          "pushed_at": "2026-12-08T02:34:39Z",
+          "stars": 77722
+        },
+        "openai/openai-cua-sample-app": {
+          "forks": 445,
+          "pushed_at": "2026-10-19T06:01:47Z",
+          "stars": 1940
+        },
+        "openai/openai-dotnet": {
+          "forks": 440,
+          "pushed_at": "2026-12-07T10:25:57Z",
+          "stars": 2732
+        },
+        "openai/openai-go": {
+          "forks": 364,
+          "pushed_at": "2026-12-08T01:23:13Z",
+          "stars": 3562
+        },
+        "openai/openai-guardrails-python": {
+          "forks": 57,
+          "pushed_at": "2026-12-07T17:56:55Z",
+          "stars": 275
+        },
+        "openai/openai-java": {
+          "forks": 277,
+          "pushed_at": "2026-12-08T05:04:47Z",
+          "stars": 1575
+        },
+        "openai/openai-node": {
+          "forks": 1644,
+          "pushed_at": "2026-12-07T23:40:09Z",
+          "stars": 11308
+        },
+        "openai/openai-openapi": {
+          "forks": 541,
+          "pushed_at": "2026-12-08T01:30:50Z",
+          "stars": 2602
+        },
+        "openai/openai-python": {
+          "forks": 5798,
+          "pushed_at": "2026-12-07T23:40:33Z",
+          "stars": 32320
+        },
+        "openai/openai-ruby": {
+          "forks": 68,
+          "pushed_at": "2026-12-08T01:01:15Z",
+          "stars": 483
+        },
+        "openai/orchard": {
+          "forks": 78,
+          "pushed_at": "2026-12-03T17:33:20Z",
+          "stars": 637
+        },
+        "openai/php2shell-checker": {
+          "forks": 149,
+          "pushed_at": "2026-10-22T22:55:16Z",
+          "stars": 1471
+        },
+        "openai/plugins": {
+          "forks": 1159,
+          "pushed_at": "2026-12-08T04:49:50Z",
+          "stars": 8596
+        },
+        "openai/role-specific-plugins": {
+          "forks": 90,
+          "pushed_at": "2026-09-30T16:49:50Z",
+          "stars": 563
+        },
+        "openai/sign-in-with-chatgpt-devkit": {
+          "forks": 42,
+          "pushed_at": "2026-10-07T16:37:23Z",
+          "stars": 473
+        },
+        "openai/symphony": {
+          "forks": 2917,
+          "pushed_at": "2026-09-15T22:14:59Z",
+          "stars": 28332
+        },
+        "openai/tart": {
+          "forks": 465,
+          "pushed_at": "2026-12-08T05:31:04Z",
+          "stars": 8204
+        },
+        "openai/tiktoken": {
+          "forks": 1712,
+          "pushed_at": "2026-11-08T08:48:20Z",
+          "stars": 19799
+        },
+        "openai/tunnel-client": {
+          "forks": 150,
+          "pushed_at": "2026-12-03T00:18:04Z",
+          "stars": 678
         }
       }
     }
