@@ -774,6 +774,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "imagegencam": "realtime-voice-multimodal",
         "longgapsbetweenprimes": "research-models",
         "mcp-extensions": "apps-chatkit",
+        # Evidence 2026-12-11: mcpfs (3.7k stars) mounts MCP servers as a read-only
+        # filesystem so tools and skill files run as shell commands inside agent
+        # sandboxes/VMs; it is agent tooling, not an API client, but "cli"/"rust"
+        # wording placed it in API SDKs, Specs & CLIs.
+        "mcpfs": "agents-codex",
         "navierstokesandeuler": "research-models",
         "orchard": "agents-codex",
         "php2shell-checker": "safety-governance",
