@@ -772,6 +772,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "euphony": "research-models",
         "gabriel": "evals-benchmarks",
         "imagegencam": "realtime-voice-multimodal",
+        # Evidence 2026-12-27: jillclimb (created 2026-12-16, 922 stars) is an
+        # experimental JavaScript/WebAssembly runtime in safe Rust for running
+        # untrusted code in-process; it is systems/runtime tooling, not an API
+        # client, but no keyword matched so it fell to the API SDKs default.
+        "jillclimb": "research-models",
         "longgapsbetweenprimes": "research-models",
         "mcp-extensions": "apps-chatkit",
         # Evidence 2026-12-11: mcpfs (3.7k stars) mounts MCP servers as a read-only
