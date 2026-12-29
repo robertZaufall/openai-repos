@@ -205,6 +205,7 @@ CLUSTERS: tuple[Cluster, ...] = (
             "notebook",
             "quickstart",
             "sample",
+            "samples",
             "starter",
             "workshop",
         ),
@@ -785,6 +786,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         # wording placed it in API SDKs, Specs & CLIs.
         "mcpfs": "agents-codex",
         "navierstokesandeuler": "research-models",
+        # Evidence 2026-12-29: openai-structured-outputs-samples (revived 2026-12-29,
+        # 689 stars) is a collection of sample apps for Structured Outputs, not an
+        # Apps SDK / ChatKit product UI integration; "Sample apps" tied with
+        # apps-chatkit and lost on cluster order.
+        "openai-structured-outputs-samples": "cookbooks-examples",
         "orchard": "agents-codex",
         "php2shell-checker": "safety-governance",
         "planttalk": "realtime-voice-multimodal",
