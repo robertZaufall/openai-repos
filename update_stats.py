@@ -791,6 +791,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         # Apps SDK / ChatKit product UI integration; "Sample apps" tied with
         # apps-chatkit and lost on cluster order.
         "openai-structured-outputs-samples": "cookbooks-examples",
+        # Evidence 2026-12-31: openai-support-agent-demo (214 stars) is a NextJS
+        # demo of a customer-support agent with human-in-the-loop review, not an
+        # API client. Generic "api"/"typescript" wording tied the scores and the
+        # API SDKs cluster won by order; place it beside openai-cs-agents-demo.
+        "openai-support-agent-demo": "agents-codex",
         "orchard": "agents-codex",
         "php2shell-checker": "safety-governance",
         "planttalk": "realtime-voice-multimodal",
